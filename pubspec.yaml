@@ -1,0 +1,29 @@
+name: image_cropper_toolkit
+description: "A reusable Flutter image cropper screen with rotate, flip, and repeat-crop support."
+version: 0.0.1
+homepage: https://github.com/umarshyk99/image_cropper_toolkit
+repository: https://github.com/umarshyk99/image_cropper_toolkit
+issue_tracker: https://github.com/umarshyk99/image_cropper_toolkit/issues
+documentation: https://github.com/umarshyk99/image_cropper_toolkit#readme
+topics:
+  - image-cropper
+  - crop
+  - image
+  - flutter
+
+environment:
+  sdk: ^3.12.0
+  flutter: ">=1.17.0"
+
+dependencies:
+  cross_file: ^0.3.4+2
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
